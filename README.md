@@ -45,7 +45,7 @@ can be checked.
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/luiz-v-oliveira)
-- [Portfolio](https://portfolio-dun-ten-yf52rcd2wv.vercel.app/)
-- luizvictorred@gmail.com
+- [Portfolio](https://luizoliveira.dev)
+- luiz@luizoliveira.dev
 
 Open to full-stack and AI engineering roles.
