@@ -1,7 +1,7 @@
 # Luiz Oliveira
 
 **Full Stack Developer & Applied AI Engineer**
-React · TypeScript · Next.js · Node · Python · Flutter · LLMs in production · RAG · MCP · Clean Architecture
+React · TypeScript · Next.js · Node · Express · Python · PostgreSQL · Flutter · LLMs in production · RAG · MCP · Clean Architecture
 
 São Paulo, Brazil
 
@@ -36,8 +36,9 @@ can be checked.
 ## Stack
 
 **Front** React · TypeScript · Next.js · Vite · Flutter · Dart
-**Back** Node.js · Python · PostgreSQL · Supabase · REST
+**Back** Node.js · Express · Python · PostgreSQL · TypeORM · MongoDB · Supabase · REST
 **Infra** Docker · CI/CD · GitHub Actions · Railway
+**Test** Vitest · React Testing Library · Cypress · mutation testing
 **AI** LLMs in production · RAG · MCP · agentic development
 
 ---
