@@ -39,7 +39,7 @@ can be checked.
 - **Back** — Node.js · Express · Python · PostgreSQL · TypeORM · MongoDB · Supabase · REST
 - **Infra** — Docker · CI/CD · GitHub Actions · Railway
 - **Testing** — Vitest · React Testing Library · Cypress
-- **AI** — LLMs in production · RAG · MCP · Claude Code · agentic development
+- **AI** — LLMs in production · RAG · MCP · Claude Code · Agentic Development
 
 ---
 
