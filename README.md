@@ -35,11 +35,11 @@ can be checked.
 
 ## Stack
 
-**Front** React · TypeScript · Next.js · Vite · Flutter · Dart
-**Back** Node.js · Express · Python · PostgreSQL · TypeORM · MongoDB · Supabase · REST
-**Infra** Docker · CI/CD · GitHub Actions · Railway
-**Test** Vitest · React Testing Library · Cypress · mutation testing
-**AI** LLMs in production · RAG · MCP · agentic development
+- **Front** — React · TypeScript · Next.js · Vite · Flutter · Dart
+- **Back** — Node.js · Express · Python · PostgreSQL · TypeORM · MongoDB · Supabase · REST
+- **Infra** — Docker · CI/CD · GitHub Actions · Railway
+- **Testing** — Vitest · React Testing Library · Cypress
+- **AI** — LLMs in production · RAG · MCP · Claude Code · agentic development
 
 ---
 
