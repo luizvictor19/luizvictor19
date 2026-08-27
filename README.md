@@ -1,17 +1,24 @@
 # Luiz Oliveira
 
 **Full Stack Developer & Applied AI Engineer**
+
 React · TypeScript · Next.js · Node · Express · Python · PostgreSQL · Flutter · LLMs in production · RAG · MCP · Clean Architecture
 
 São Paulo, Brazil
 
 ---
 
-Four years building and maintaining the M2M connectivity platform at **Lyra
-M2M**, serving enterprise clients in finance, e-commerce and micromobility. Four
-products in parallel (admin, sales, platform and app) on a microfrontend
-architecture, from the front end through to deploy: complex business rules under
-Clean Architecture, Docker, CI/CD pipelines, code review and mentoring.
+Five years building software, four of them on the M2M connectivity platform at
+**Lyra M2M**, serving enterprise clients in payments, urban mobility and
+logistics. Four products in parallel (admin, commercial, platform and app) on a
+microfrontend architecture, from the data model through to deploy.
+
+On the product side that meant React, TypeScript and Flutter; on the server, Node
+with Express over a PostgreSQL schema modelled in TypeORM, with authentication,
+role-based authorization and the error contracts for the APIs, plus integrations
+with carrier APIs and third-party systems; and on the way out, complex business
+rules under Clean Architecture, Docker, CI/CD pipelines and deploys to the
+company's own infrastructure.
 
 Owning four products at once means the decision of *what not to build* matters as
 much as the building, so a lot of that work happened next to the product and
@@ -20,7 +27,8 @@ to settle a question early rather than shipping to find out.
 
 Now I build AI systems in production, with one thing at the centre: **verifiable
 reliability**. Every extracted claim points at the literal passage it came from,
-and every threshold is measured and dated rather than guessed.
+every threshold is measured and dated rather than guessed, and every pure module
+is deliberately broken to prove a test fails.
 
 That is what **[prediction-radar](https://github.com/luizvictor19/prediction-radar)**
 is for. It is a research system that reads the resolution rules of prediction
