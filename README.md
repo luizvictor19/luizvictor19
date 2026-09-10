@@ -1,6 +1,6 @@
 # Luiz Oliveira
 
-**Full Stack Developer & Applied AI Engineer**
+**Full Stack Developer & AI Engineer**
 
 React · TypeScript · Next.js · Node · Express · Python · PostgreSQL · Flutter · LLMs in production · RAG · MCP · Clean Architecture
 
